@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+celerybeat-schedule
+instance/
+.env
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+.pytest_cache/
+
+# VSCode
+.vscode/
+
+# Docker
+*.log
+docker-compose.override.yml
+
+# Misc
+.DS_Store
+*.egg-info/
+.eggs/
+dist/
+build/
